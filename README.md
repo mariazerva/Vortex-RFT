@@ -26,7 +26,8 @@ The Vortex GPGPU framework has to be already installed. This extension is built 
 
 ### Quick Install
 
-# From the Vortex-RFT directory
+From the Vortex-RFT directory:
+
 ./install_rft_sources.sh /path/to/vortex_home
 
 ## Configuration
