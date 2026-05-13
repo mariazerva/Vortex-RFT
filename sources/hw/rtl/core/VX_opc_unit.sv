@@ -243,7 +243,7 @@ module VX_opc_unit import VX_gpu_pkg::*; #(
         
         // Initialize first 7 seeds with rotation
         for (integer j = 0; j < 7; ++j) begin
-            fi_seeds[j] = base_seeds[(j + base_offset) % 7];
+            fi_seeds[j] = base_seeds[(4'(j) + 4'(base_offset)) % 7];
         end
         
         // Derive additional seeds (indices 7+) from fi_seeds[0]
